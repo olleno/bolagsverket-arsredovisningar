@@ -1,4 +1,4 @@
-Hamtad 2026-12-01
+Hamtad 2026-12-08
 Manadsdelar: 837
 Arsredovisningar: 1161511
 Misslyckade delar: 48
